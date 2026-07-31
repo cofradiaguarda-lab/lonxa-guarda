@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="gl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lonxa da Guarda</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Librería para convertir la tarjeta en imagen -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        <!-- Tarjeta que se convertirá en imagen -->
+        <div class="tarjeta-lonxa" id="tarjeta">
+            <header class="header-lonxa">
+                <img src="imagenes/Logo Cofradia.png" alt="Cofradía A Guarda" class="logo-cabecera">
+                <div class="titulos">
+                    <h1>LONXA DA GUARDA</h1>
+                    <h2>Gremio de Pescadores de Santa Tecla</h2>
+                </div>
+                <img src="imagenes/Logo Ormaluga Sen Fondo.png" alt="Ormaluga" class="logo-cabecera">
+            </header>
+
+            <div class="banner-disponible">
+                <span>TENEMOS DISPONIBLE HOY</span>
+            </div>
+
+            <ul class="lista-productos" id="lista-productos">
+                <li>
+                    <span class="especie" contenteditable="true">MARAGOTA</span>
+                    <span class="puntos"></span>
+                    <span class="precio" contenteditable="true">1,00 €/kg</span>
+                    <button class="btn-borrar" onclick="borrarFila(this)">✕</button>
+                </li>
+                <li>
+                    <span class="especie" contenteditable="true">PINTO (&lt;1kg)</span>
+                    <span class="puntos"></span>
+                    <span class="precio" contenteditable="true">6,00 €/kg</span>
+                    <button class="btn-borrar" onclick="borrarFila(this)">✕</button>
+                </li>
+                <li>
+                    <span class="especie" contenteditable="true">CABALA</span>
+                    <span class="puntos"></span>
+                    <span class="precio" contenteditable="true">3,00 €/kg</span>
+                    <button class="btn-borrar" onclick="borrarFila(this)">✕</button>
+                </li>
+            </ul>
+
+            <footer class="footer-lonxa">
+                <img src="imagenes/Logo Pescaderias.png" alt="PescadeRías" class="logo-footer">
+                <p class="slogan">PRODUCTO FRESCO DE LA LONXA</p>
+            </footer>
+        </div>
+
+        <!-- Botonera de control (Fuera de la tarjeta) -->
+        <div class="acciones">
+            <button class="btn-accion btn-añadir" onclick="añadirEspecie()">+ Añadir Pescado</button>
+            <button class="btn-accion btn-descargar" onclick="descargarImagen()">📸 Descargar Imagen</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

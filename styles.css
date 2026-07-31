@@ -1,0 +1,182 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.contenedor-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 550px;
+}
+
+.tarjeta-lonxa {
+    background: white;
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    padding: 30px;
+    border: 2px solid #0d3b66;
+}
+
+.header-lonxa {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.logo-cabecera {
+    height: 65px;
+    max-width: 90px;
+    object-fit: contain;
+}
+
+.titulos h1 {
+    color: #0d3b66;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.titulos h2 {
+    color: #4a5568;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-top: 2px;
+}
+
+.banner-disponible {
+    background-color: #0d3b66;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.lista-productos {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.lista-productos li {
+    display: flex;
+    align-items: center;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 16px;
+    position: relative;
+}
+
+.especie, .precio {
+    outline: none;
+    padding: 2px 4px;
+    border-radius: 4px;
+}
+
+.especie:focus, .precio:focus {
+    background-color: #e2e8f0;
+}
+
+.puntos {
+    flex-grow: 1;
+    border-bottom: 2px dotted #718096;
+    margin: 0 12px;
+    height: 12px;
+}
+
+.precio {
+    color: #0d3b66;
+}
+
+/* Botón discreto para borrar filas */
+.btn-borrar {
+    background: #e53e3e;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 22px;
+    height: 22px;
+    font-size: 12px;
+    cursor: pointer;
+    margin-left: 10px;
+    opacity: 0.3;
+    transition: opacity 0.2s;
+}
+
+.lista-productos li:hover .btn-borrar {
+    opacity: 1;
+}
+
+/* Ocultar botones al generar imagen */
+body.modo-captura .btn-borrar {
+    display: none !important;
+}
+
+.footer-lonxa {
+    text-align: center;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 20px;
+}
+
+.logo-footer {
+    height: 55px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.slogan {
+    color: #0d3b66;
+    font-size: 0.9rem;
+    font-weight: 800;
+}
+
+/* Botonera Principal */
+.acciones {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+}
+
+.btn-accion {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.1s, background-color 0.2s;
+}
+
+.btn-accion:active {
+    transform: scale(0.98);
+}
+
+.btn-añadir {
+    background-color: #e2e8f0;
+    color: #2d3748;
+}
+
+.btn-descargar {
+    background-color: #2b6cb0;
+    color: white;
+}
