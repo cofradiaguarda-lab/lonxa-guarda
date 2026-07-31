@@ -42,8 +42,8 @@ body {
 }
 
 .logo-cabecera {
-    height: 65px;
-    max-width: 90px;
+    height: 90px;
+    max-width: 130px;
     object-fit: contain;
 }
 
