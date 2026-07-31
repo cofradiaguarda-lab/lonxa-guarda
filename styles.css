@@ -180,8 +180,3 @@ body.modo-captura .btn-borrar {
     background-color: #2b6cb0;
     color: white;
 }
-
-img[src*="Ormaluga"] {
-    height: 95px !important;
-    max-width: 180px !important;
-}
